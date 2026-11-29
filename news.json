@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T06:52:02.473Z",
+  "lastUpdated": "2026-11-29T06:14:45.857Z",
   "items": [
     {
       "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
@@ -254,14 +254,14 @@
       "pubDate": "2026-11-23T20:25:17.000Z"
     },
     {
-      "title": "Amazon API Gateway announces API Portal",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal",
+      "title": "Amazon SageMaker HyperPod now supports managed observability and user management extensions for Slurm clusters",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-hyperpod-extensions",
       "source": "AWS What's New",
       "pubDate": "2026-11-23T20:00:00.000Z"
     },
     {
-      "title": "Amazon SageMaker HyperPod now supports managed observability and user management extensions for Slurm clusters",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-hyperpod-extensions",
+      "title": "Amazon API Gateway announces API Portal",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal",
       "source": "AWS What's New",
       "pubDate": "2026-11-23T20:00:00.000Z"
     },
@@ -326,8 +326,8 @@
       "pubDate": "2026-11-23T17:00:00.000Z"
     },
     {
-      "title": "Amazon SageMaker HyperPod extends AMI auto-patching to Slurm and inference on EKS",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-patching-slurm-eks-inference",
+      "title": "AWS Quick adds identity-aware access via 3LO for Snowflake and Databricks structured data sources",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-snowflake-databricks-3lo-end-user-permissions",
       "source": "AWS What's New",
       "pubDate": "2026-11-23T17:00:00.000Z"
     },
@@ -338,14 +338,8 @@
       "pubDate": "2026-11-23T17:00:00.000Z"
     },
     {
-      "title": "AWS Quick adds identity-aware access via 3LO for Snowflake and Databricks structured data sources",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-snowflake-databricks-3lo-end-user-permissions",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:00:00.000Z"
-    },
-    {
-      "title": "RDS PostgreSQL now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/postgresql-19-amazon-rds-database-preview-environment",
+      "title": "Amazon SageMaker HyperPod extends AMI auto-patching to Slurm and inference on EKS",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-patching-slurm-eks-inference",
       "source": "AWS What's New",
       "pubDate": "2026-11-23T17:00:00.000Z"
     },
@@ -358,6 +352,12 @@
     {
       "title": "Amazon SageMaker HyperPod deep health check now validates training correctness",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-training-validation",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-23T17:00:00.000Z"
+    },
+    {
+      "title": "RDS PostgreSQL now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/postgresql-19-amazon-rds-database-preview-environment",
       "source": "AWS What's New",
       "pubDate": "2026-11-23T17:00:00.000Z"
     }
