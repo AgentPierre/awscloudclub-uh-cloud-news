@@ -1,6 +1,180 @@
 {
-  "lastUpdated": "2026-11-29T06:14:45.857Z",
+  "lastUpdated": "2026-11-30T06:55:27.390Z",
   "items": [
+    {
+      "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T22:49:00.000Z"
+    },
+    {
+      "title": "AWS Certificate Manager announces Essentials and Pro plans",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T22:30:00.000Z"
+    },
+    {
+      "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T21:00:00.000Z"
+    },
+    {
+      "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T21:00:00.000Z"
+    },
+    {
+      "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T20:18:00.000Z"
+    },
+    {
+      "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T20:05:00.000Z"
+    },
+    {
+      "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T18:51:00.000Z"
+    },
+    {
+      "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T18:29:00.000Z"
+    },
+    {
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T18:00:00.000Z"
+    },
+    {
+      "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T17:00:00.000Z"
+    },
+    {
+      "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T17:00:00.000Z"
+    },
+    {
+      "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T17:00:00.000Z"
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T17:00:00.000Z"
+    },
+    {
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T17:00:00.000Z"
+    },
+    {
+      "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T16:00:00.000Z"
+    },
+    {
+      "title": "AWS announces gated preview of Amazon EC2 at the edge",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T16:00:00.000Z"
+    },
+    {
+      "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T16:00:00.000Z"
+    },
+    {
+      "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "title": "AWS announces the public preview of AWS IAM Credential Broker",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Backup now protects on-premises and self-managed workloads",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "Amazon CloudWatch now supports profiles (preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "AWS announces the Multicloud Placement Advisor",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Systems Manager Cloud Extensions is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Transform for mainframe introduces a modernization build agent (preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "Announcing Amazon EC2 High Memory U8inh instances",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "AWS announces Payments Manager",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "AWS introduces Forward Deployed Engineering Competency for Services Partners",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners",
+      "source": "AWS What's New",
+      "pubDate": "2026-11-29T07:00:00.000Z"
+    },
     {
       "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster",
@@ -186,180 +360,6 @@
       "link": "https://aws.amazon.com/blogs/security/aws-completed-its-second-iso-iec-420012023-surveillance-audit",
       "source": "AWS Security Blog",
       "pubDate": "2026-11-24T18:32:21.000Z"
-    },
-    {
-      "title": "AWS achieves Spain’s national Limited Distribution (Difusión Limitada) and NATO Restricted accreditation in the AWS Europe (Spain) Region",
-      "link": "https://aws.amazon.com/blogs/security/aws-achieves-spains-national-limited-distribution-difusion-limitada-and-nato-restricted-accreditation-in-the-aws-europe-spain-region",
-      "source": "AWS Security Blog",
-      "pubDate": "2026-11-24T17:38:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer dashboards now support grouping historical metrics by time interval",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-time-interval",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-24T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon OpenSearch Service optimized engine supports high-cardinality query and DSL",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-distributed-joins",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-24T17:00:00.000Z"
-    },
-    {
-      "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
-      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
-      "source": "AWS News Blog",
-      "pubDate": "2026-11-24T15:39:59.000Z"
-    },
-    {
-      "title": "Amazon RDS for SQL Server now supports up to 500 databases per instance",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sqlserver-supports-500-databases-per-instance",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-24T08:00:00.000Z"
-    },
-    {
-      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
-      "source": "AWS Machine Learning Blog",
-      "pubDate": "2026-11-24T05:01:14.000Z"
-    },
-    {
-      "title": "Know the identity behind the role: Authorize and audit with trusted identity propagation",
-      "link": "https://aws.amazon.com/blogs/security/know-the-identity-behind-the-role-authorize-and-audit-with-trusted-identity-propagation",
-      "source": "AWS Security Blog",
-      "pubDate": "2026-11-24T02:52:38.000Z"
-    },
-    {
-      "title": "Amazon EC2 X8i instances are now available in the Asia Pacific (New Zealand) Region",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-x8i-new-zealand",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T23:21:00.000Z"
-    },
-    {
-      "title": "AWS Sign-In introduces configurable Sign-in duration of up to 90 days",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/configurable-aws-sign-in-duration",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T23:14:00.000Z"
-    },
-    {
-      "title": "Introducing AWS WAF simplified pricing",
-      "link": "https://aws.amazon.com/blogs/security/introducing-aws-waf-simplified-pricing",
-      "source": "AWS Security Blog",
-      "pubDate": "2026-11-23T20:35:03.000Z"
-    },
-    {
-      "title": "Introducing API and AI security on AWS, from discovery to protection",
-      "link": "https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection",
-      "source": "AWS Security Blog",
-      "pubDate": "2026-11-23T20:25:17.000Z"
-    },
-    {
-      "title": "Amazon SageMaker HyperPod now supports managed observability and user management extensions for Slurm clusters",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-hyperpod-extensions",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T20:00:00.000Z"
-    },
-    {
-      "title": "Amazon API Gateway announces API Portal",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T20:00:00.000Z"
-    },
-    {
-      "title": "Amazon OpenSearch Service now supports OpenSearch version 3.9",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-opensearch-3-9",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T19:30:00.000Z"
-    },
-    {
-      "title": "AWS WAF introduces simplified pricing",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-waf-introduces-simplified-pricing",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T18:51:00.000Z"
-    },
-    {
-      "title": "AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T18:47:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer launches the ability to force logout agents directly from the analytics dashboard",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-force-logout",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T18:35:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer now lets you test AI model version upgrades for automated evaluations",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-test-ai-model-version-upgrades-automated-evaluations",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T18:00:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer expands automated performance evaluations to 45 new languages",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-expands-automated-performance-evaluations-new-languages",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T18:00:00.000Z"
-    },
-    {
-      "title": "Amazon CloudFront is now available in the AWS European Sovereign Cloud",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudfront-european-sovereign-cloud",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T18:00:00.000Z"
-    },
-    {
-      "title": "AWS Partner Central expands analytics access with Partner Central Agents and Data Subscriptions",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/partner-analytics-agent-s3",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:36:00.000Z"
-    },
-    {
-      "title": "AgentCore runtime instances are now generally available in the AWS GovCloud (US-West) Region",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-instances-govcloud",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:21:00.000Z"
-    },
-    {
-      "title": "Amazon CloudFront Announces HTTP/2 Support for Connections to Origins",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-cloudfront-http2-origins",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:00:00.000Z"
-    },
-    {
-      "title": "AWS Quick adds identity-aware access via 3LO for Snowflake and Databricks structured data sources",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-snowflake-databricks-3lo-end-user-permissions",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon SageMaker HyperPod now detects and recovers hung training jobs on Slurm clusters",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-slurm-hung-jobs",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon SageMaker HyperPod extends AMI auto-patching to Slurm and inference on EKS",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-patching-slurm-eks-inference",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon SageMaker HyperPod now detects Kubernetes issues affecting training",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-k8s-monitoring-agent",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon SageMaker HyperPod deep health check now validates training correctness",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-training-validation",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:00:00.000Z"
-    },
-    {
-      "title": "RDS PostgreSQL now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/postgresql-19-amazon-rds-database-preview-environment",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-23T17:00:00.000Z"
     }
   ]
 }
