@@ -1,6 +1,306 @@
 {
-  "lastUpdated": "2026-12-01T14:56:08.967Z",
+  "lastUpdated": "2026-12-02T20:39:17.427Z",
   "items": [
+    {
+      "title": "AWS helps agents do more with your data",
+      "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
+      "source": "AWS News Blog",
+      "pubDate": "2026-12-02T16:31:02.000Z"
+    },
+    {
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T16:00:00.000Z"
+    },
+    {
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T16:00:00.000Z"
+    },
+    {
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:24:00.000Z"
+    },
+    {
+      "title": "AWS Ops Agent integrates with Well-Architected optimization",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Ops Agent  adds constellations for cross-team incident response",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "Announcing the general availability of AWS Assurance",
+      "link": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance",
+      "source": "AWS Security Blog",
+      "pubDate": "2026-12-01T18:33:39.000Z"
+    },
+    {
+      "title": "AWS builds for more ambitious agents",
+      "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
+      "source": "AWS News Blog",
+      "pubDate": "2026-12-01T17:52:24.000Z"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T17:00:00.000Z"
+    },
+    {
+      "title": "AWS is making a higher standard of security possible",
+      "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
+      "source": "AWS News Blog",
+      "pubDate": "2026-12-01T16:32:44.000Z"
+    },
+    {
+      "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:11:00.000Z"
+    },
+    {
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T15:00:00.000Z"
+    },
+    {
+      "title": "Amazon Athena powered by DuckDB, now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T14:59:00.000Z"
+    },
+    {
+      "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T14:00:00.000Z"
+    },
+    {
+      "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T13:00:00.000Z"
+    },
+    {
+      "title": "AWS announces AI cost governance in AWS Billing and Cost Management",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:54:00.000Z"
+    },
+    {
+      "title": "Introducing AWS Continuum for agents (Gated Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:19:00.000Z"
+    },
+    {
+      "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:08:00.000Z"
+    },
+    {
+      "title": "AWS Quick Now Consumes Agent Context from AWS Context",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:07:00.000Z"
+    },
+    {
+      "title": "AWS Greenlight (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Context is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Amazon EKS announces support for agent and workload identity (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Introducing AWS Continuum web app (Gated Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "​Introducing AWS Continuum for threats (Gated Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
     {
       "title": "AWS builds new paths from idea to app for developers",
       "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
@@ -44,14 +344,14 @@
       "pubDate": "2026-11-30T08:00:00.000Z"
     },
     {
-      "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types",
+      "title": "AWS Transform now supports EBS Adaptive Volumes",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes",
       "source": "AWS What's New",
       "pubDate": "2026-11-30T08:00:00.000Z"
     },
     {
-      "title": "AWS Transform now supports EBS Adaptive Volumes",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes",
+      "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types",
       "source": "AWS What's New",
       "pubDate": "2026-11-30T08:00:00.000Z"
     },
@@ -60,306 +360,6 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls",
       "source": "AWS What's New",
       "pubDate": "2026-11-30T06:00:00.000Z"
-    },
-    {
-      "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-30T02:51:00.000Z"
-    },
-    {
-      "title": "New features for AWS Quick include Kiro integration and a shared license",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-30T00:58:00.000Z"
-    },
-    {
-      "title": "Find, buy, and pull premium container content on Amazon ECR Public",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T23:19:00.000Z"
-    },
-    {
-      "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T22:49:00.000Z"
-    },
-    {
-      "title": "AWS Certificate Manager announces Essentials and Pro plans",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T22:30:00.000Z"
-    },
-    {
-      "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T21:00:00.000Z"
-    },
-    {
-      "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T21:00:00.000Z"
-    },
-    {
-      "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T20:18:00.000Z"
-    },
-    {
-      "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T20:05:00.000Z"
-    },
-    {
-      "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T18:56:00.000Z"
-    },
-    {
-      "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T18:51:00.000Z"
-    },
-    {
-      "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T18:29:00.000Z"
-    },
-    {
-      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T18:00:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T18:00:00.000Z"
-    },
-    {
-      "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T18:00:00.000Z"
-    },
-    {
-      "title": "AWS Quick now includes Quick Docs (Preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:37:00.000Z"
-    },
-    {
-      "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:00:00.000Z"
-    },
-    {
-      "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, PayPal and Amazon Pay",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:00:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:00:00.000Z"
-    },
-    {
-      "title": "Simplified external tool integration for AgentCore harness is now available in preview",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T17:00:00.000Z"
-    },
-    {
-      "title": "Announcing Amazon EC2 M9i instances (Preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T16:00:00.000Z"
-    },
-    {
-      "title": "Amazon Bedrock AgentCore runtime adds x86 support",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T16:00:00.000Z"
-    },
-    {
-      "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T16:00:00.000Z"
-    },
-    {
-      "title": "AWS announces gated preview of Amazon EC2 at the edge",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T16:00:00.000Z"
-    },
-    {
-      "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T16:00:00.000Z"
-    },
-    {
-      "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T16:00:00.000Z"
-    },
-    {
-      "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T10:00:00.000Z"
-    },
-    {
-      "title": "AWS announces the public preview of AWS IAM Credential Broker",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "AWS Backup now protects on-premises and self-managed workloads",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Amazon CloudWatch now supports profiles (preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "AWS announces the Multicloud Placement Advisor",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "AWS Systems Manager Cloud Extensions is now generally available",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer agent workspace now supports real-time data integration",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Chatting with your data in Amazon Connect Customer is now generally available",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "AWS Transform for mainframe introduces a modernization build agent (preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Announcing Amazon EC2 High Memory U8inh instances",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "AWS announces Payments Manager",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-29T08:00:00.000Z"
     }
   ]
 }
