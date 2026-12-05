@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-04T00:15:18.421Z",
+  "lastUpdated": "2026-12-05T06:38:58.607Z",
   "items": [
+    {
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-04T22:55:00.000Z"
+    },
+    {
+      "title": "Introducing AWS Credential Daemon",
+      "link": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon",
+      "source": "AWS Security Blog",
+      "pubDate": "2026-12-04T21:57:05.000Z"
+    },
+    {
+      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "link": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview",
+      "source": "AWS Security Blog",
+      "pubDate": "2026-12-04T18:03:27.000Z"
+    },
+    {
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "source": "AWS Machine Learning Blog",
+      "pubDate": "2026-12-04T15:47:36.000Z"
+    },
     {
       "title": "Accelerating the adoption of post-quantum cryptography",
       "link": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography",
@@ -32,10 +56,28 @@
       "pubDate": "2026-12-02T16:00:00.000Z"
     },
     {
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T15:00:00.000Z"
+    },
+    {
       "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops",
       "source": "AWS What's New",
       "pubDate": "2026-12-02T08:24:00.000Z"
+    },
+    {
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-02T08:00:00.000Z"
     },
     {
       "title": "AWS Ops Agent integrates with Well-Architected optimization",
@@ -50,14 +92,8 @@
       "pubDate": "2026-12-02T08:00:00.000Z"
     },
     {
-      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-02T08:00:00.000Z"
-    },
-    {
-      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise",
+      "title": "AWS CodeDeploy agent now supports macOS",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos",
       "source": "AWS What's New",
       "pubDate": "2026-12-02T08:00:00.000Z"
     },
@@ -128,6 +164,18 @@
       "pubDate": "2026-12-01T16:00:00.000Z"
     },
     {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T16:00:00.000Z"
+    },
+    {
       "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock",
       "source": "AWS What's New",
@@ -142,18 +190,6 @@
     {
       "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-01T16:00:00.000Z"
-    },
-    {
-      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-01T16:00:00.000Z"
-    },
-    {
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview",
       "source": "AWS What's New",
       "pubDate": "2026-12-01T16:00:00.000Z"
     },
@@ -218,6 +254,12 @@
       "pubDate": "2026-12-01T08:07:00.000Z"
     },
     {
+      "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
       "title": "AWS Greenlight (Preview)",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
       "source": "AWS What's New",
@@ -248,12 +290,6 @@
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
-      "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-01T08:00:00.000Z"
-    },
-    {
       "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview",
       "source": "AWS What's New",
@@ -272,8 +308,8 @@
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
-      "title": "​Introducing AWS Continuum for threats (Gated Preview)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview",
+      "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2",
       "source": "AWS What's New",
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
@@ -284,14 +320,20 @@
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
+      "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
       "title": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga",
       "source": "AWS What's New",
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
-      "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon",
+      "title": "​Introducing AWS Continuum for threats (Gated Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview",
       "source": "AWS What's New",
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
@@ -308,12 +350,6 @@
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
-      "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-01T08:00:00.000Z"
-    },
-    {
       "title": "AWS builds new paths from idea to app for developers",
       "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
       "source": "AWS News Blog",
@@ -324,42 +360,6 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att",
       "source": "AWS What's New",
       "pubDate": "2026-11-30T19:30:00.000Z"
-    },
-    {
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "source": "AWS Machine Learning Blog",
-      "pubDate": "2026-11-30T18:55:54.000Z"
-    },
-    {
-      "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-30T17:01:00.000Z"
-    },
-    {
-      "title": "Amazon EBS now supports multi-Availability Zone volumes",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-30T16:45:00.000Z"
-    },
-    {
-      "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-30T14:00:00.000Z"
-    },
-    {
-      "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-30T08:00:00.000Z"
-    },
-    {
-      "title": "AWS Transform now supports EBS Adaptive Volumes",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes",
-      "source": "AWS What's New",
-      "pubDate": "2026-11-30T08:00:00.000Z"
     }
   ]
 }
